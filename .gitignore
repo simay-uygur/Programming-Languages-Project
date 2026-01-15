@@ -1,0 +1,45 @@
+# macOS
+*/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Compiled output
+*.o
+*.out
+*.exe
+parser
+a.out
+
+# Lex/Yacc generated files
+lex.yy.c
+y.tab.c
+y.tab.h
+*.tab.c
+*.tab.h
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# Build directories
+build/
+dist/
+bin/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
