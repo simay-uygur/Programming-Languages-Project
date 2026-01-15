@@ -2,7 +2,7 @@
 
 A course project at Bilkent University (CS315) focused on defining the syntax and semantics of a custom programming language using Lex and Yacc.
 
-## 📋 Project Overview
+## Project Overview
 
 This repository contains two main projects:
 
@@ -21,7 +21,7 @@ This repository contains two main projects:
   - `CS315_S25_Team17.y` - Yacc grammar specification file
   - Test programs with valid and syntax error examples
 
-## 🛠️ Building the Project
+## Building the Project
 
 ### Project 2 (Parser)
 Navigate to the Project 2 directory and run:
@@ -41,7 +41,7 @@ This will:
 make clean
 ```
 
-## 🚀 Running Tests
+## Running Tests
 
 ### Project 2 Test Programs
 
@@ -63,7 +63,7 @@ Run the parser with test programs:
 ./parser < CS315_S25_Team17_5_syntax_error.txt
 ```
 
-## 📝 Language Features
+## Language Features
 
 The custom language supports:
 - **Data Types**: `int`, `float`, `bool`
@@ -78,7 +78,7 @@ The custom language supports:
 - **Arrays**: Support with `new` operator
 - **Special Values**: `null`
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 .
@@ -96,17 +96,17 @@ The custom language supports:
     └── CS315_S25_Team17_*.txt    # Test programs
 ```
 
-## 👥 Team
+## Team
 
 **Team 17** - CS315 Spring 2025
 
-## 📚 Requirements
+## Requirements
 
 - GCC (C compiler)
 - Lex/Flex (Lexical analyzer generator)
 - Yacc/Bison (Parser generator)
 - Make (Build automation tool)
 
-## 📄 License
+## License
 
 This is an academic project for CS315 - Programming Languages course at Bilkent University.
